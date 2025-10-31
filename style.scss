@@ -1,18 +1,62 @@
+*{margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 .background{
  background-image: url("./assets/background.png");
- height: 80vh;
+ height: 60vh;
  background-repeat: no-repeat;
 color: #ffffff;
 text-align: center;
 background-position: center;
 background-size: cover;
 padding-top: 200px;
+
 h1{
     font-family: "Sansita Swashed", system-ui;
 }
+
 p{
 margin-top: 15px;
 margin-bottom: 15px;
 margin-left: 300px;
 width: 50%;
+}
+}
+
+.cards {
+    background-color: #F1F8E9;
+    height: 60vh;
+}
+
+.card {
+    background-color: #ffffff;
+    width: 25vw;
+    height: 40vh;
+    text-align: center;
+    border-radius: 15px;
+    display: inline-block;
+    
+    img {
+        width: 100%;
+        height: 20vh;
+        border-radius: 15px 15px 0 0;
+    }
+    
+    h3 {
+        margin: 20px;
+    }
+
+    p {
+        margin-bottom: 20px;
+    }
+
+    button {
+        background-color: #66BB6A;
+        padding: 10px 30px;
+        border: none;
+        border-radius: 29px; // para arredondar o botão
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
 }
